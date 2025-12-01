@@ -1,4 +1,4 @@
-# COSC236 Lab 5 - Submitting Responses From Lab Document
+# Library Management System
 
 **Student:** Maksym Spizhovyi <br/>
 **Student ID:** 300 362 869
